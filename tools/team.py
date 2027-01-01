@@ -30,24 +30,28 @@ if len(groups) != 9 or ids != list(range(1, 49)):
 
 blocks = []
 for i, (title, cards) in enumerate(groups, 1):
+    columns = 1 if title == "Разработка" else 2
     label = "Цель проверки" if i == 9 else "Полномочия"
     lines = ["<details>", f"<summary><strong>{i:02}　{escape(title)}</strong> · {len(cards)}</summary>", "", "<table>"]
     for j, (number, portrait, name, role, approach, scope, new) in enumerate(cards):
-        if j % 2 == 0:
+        if j % columns == 0:
             lines.append("<tr>")
         last = j == len(cards) - 1
+        image = f'<img src="{portrait}" width="96" height="96" alt="{escape(name)}">'
         size = 'colspan="2"' if last and j % 2 == 0 else 'width="50%"'
         badge = " · <em>новое направление</em>" if new else ""
+        if columns == 1:
+            lines.extend([f'<td width="112" align="center">{image}</td>', '<td valign="top">'])
+        else:
+            lines.extend([f'<td {size} valign="top">', image + "<br>"])
         lines.extend([
-            f'<td {size} valign="top">',
-            f'<img src="{portrait}" width="96" height="96" alt="{escape(name)}"><br>',
             f'<strong>{escape(name)}</strong>　<code>#{int(number):02}</code><br>',
             f'<em>{escape(role)}</em>{badge}',
             f'<p>{escape(approach)}.</p>',
             f'<strong>{label}</strong><br>{escape(scope)}.',
             '</td>',
         ])
-        if j % 2 or last:
+        if (j + 1) % columns == 0 or last:
             lines.append("</tr>")
     lines.extend(["</table>", "", "</details>"])
     blocks.append("\n".join(lines))

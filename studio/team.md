@@ -1,14 +1,3 @@
-<!-- tabs:start -->
-<p align="center">
-  <a href="../README.md"><img src="../assets/tabs/home.svg" width="86" height="34" alt="Главная"></a>
-  <img src="../assets/tabs/team-active.svg" width="90" height="34" alt="Команда (текущий раздел)">
-  <a href="../projects/README.md"><img src="../assets/tabs/projects.svg" width="92" height="34" alt="Проекты"></a>
-  <a href="../knowledge/README.md"><img src="../assets/tabs/knowledge.svg" width="116" height="34" alt="База знаний"></a>
-  <a href="workflow.md"><img src="../assets/tabs/workflow.svg" width="104" height="34" alt="Регламент"></a>
-  <a href="roadmap.md"><img src="../assets/tabs/roadmap.svg" width="134" height="34" alt="План развития"></a>
-</p>
-<!-- tabs:end -->
-
 # Команда Gartonot Games
 
 **Статус — план.** Здесь описаны 48 позиций в девяти отделах. Владелец занимает одну позицию, Кодекс координирует 34 профильные роли и 12 виртуальных игроков. Реестр сам по себе никого не запускает. Для каждой задачи продюсер выбирает нужные роли.

@@ -6,17 +6,6 @@
   </picture>
 </p>
 
-<!-- tabs:start -->
-<p align="center">
-  <img src="assets/tabs/home-active.svg" width="86" height="34" alt="Главная (текущий раздел)">
-  <a href="studio/team.md"><img src="assets/tabs/team.svg" width="90" height="34" alt="Команда"></a>
-  <a href="projects/README.md"><img src="assets/tabs/projects.svg" width="92" height="34" alt="Проекты"></a>
-  <a href="knowledge/README.md"><img src="assets/tabs/knowledge.svg" width="116" height="34" alt="База знаний"></a>
-  <a href="studio/workflow.md"><img src="assets/tabs/workflow.svg" width="104" height="34" alt="Регламент"></a>
-  <a href="studio/roadmap.md"><img src="assets/tabs/roadmap.svg" width="134" height="34" alt="План развития"></a>
-</p>
-<!-- tabs:end -->
-
 Здесь собрана виртуальная команда игровой студии для работы в Codex. Основатель задаёт направление игры, Кодекс подключает специалистов под задачу, а команда сохраняет проверенные профессиональные выводы для будущих проектов.
 
 ## Команда
@@ -130,15 +119,17 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/11.png" width="96" height="96" alt="Андрей"><br>
+<td width="112" align="center"><img src="assets/portraits/11.png" width="96" height="96" alt="Андрей"></td>
+<td valign="top">
 <strong>Андрей</strong>　<code>#11</code><br>
 <em>Technical Director</em>
 <p>Выбирает простые, надёжные и расширяемые решения.</p>
 <strong>Полномочия</strong><br>Проводит техническое ревью, утверждает архитектурные решения после необходимого согласования.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/12.png" width="96" height="96" alt="Никита"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/12.png" width="96" height="96" alt="Никита"></td>
+<td valign="top">
 <strong>Никита</strong>　<code>#12</code><br>
 <em>Gameplay Developer</em>
 <p>Уделяет внимание отзывчивости, физике и ощущениям от взаимодействия.</p>
@@ -146,15 +137,17 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/13.png" width="96" height="96" alt="Сергей"><br>
+<td width="112" align="center"><img src="assets/portraits/13.png" width="96" height="96" alt="Сергей"></td>
+<td valign="top">
 <strong>Сергей</strong>　<code>#13</code><br>
 <em>Systems Developer</em>
 <p>Проверяет совместимость данных и последствия обновлений.</p>
 <strong>Полномочия</strong><br>Ведёт сохранения, миграции и прогрессию, может приостановить выпуск при риске потери данных.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/14.png" width="96" height="96" alt="Кирилл"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/14.png" width="96" height="96" alt="Кирилл"></td>
+<td valign="top">
 <strong>Кирилл</strong>　<code>#14</code><br>
 <em>UI Developer</em>
 <p>Проверяет состояния элементов, разрешения экрана и способы ввода.</p>
@@ -162,15 +155,17 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/15.png" width="96" height="96" alt="Роман"><br>
+<td width="112" align="center"><img src="assets/portraits/15.png" width="96" height="96" alt="Роман"></td>
+<td valign="top">
 <strong>Роман</strong>　<code>#15</code><br>
 <em>AI Developer</em> · <em>новое направление</em>
 <p>Добивается разнообразного поведения, причины которого понятны игроку.</p>
 <strong>Полномочия</strong><br>Проектирует поведение персонажей, навигацию и принятие решений.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/16.png" width="96" height="96" alt="Антон"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/16.png" width="96" height="96" alt="Антон"></td>
+<td valign="top">
 <strong>Антон</strong>　<code>#16</code><br>
 <em>Network Developer</em> · <em>новое направление</em>
 <p>Заранее рассматривает задержки, рассинхронизацию и обрывы связи.</p>
@@ -178,8 +173,8 @@
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-<img src="assets/portraits/17.png" width="96" height="96" alt="Павел"><br>
+<td width="112" align="center"><img src="assets/portraits/17.png" width="96" height="96" alt="Павел"></td>
+<td valign="top">
 <strong>Павел</strong>　<code>#17</code><br>
 <em>Tools &amp; Optimization Engineer</em>
 <p>Сначала измеряет производительность, затем оптимизирует.</p>

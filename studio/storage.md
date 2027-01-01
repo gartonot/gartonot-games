@@ -1,14 +1,3 @@
-<!-- tabs:start -->
-<p align="center">
-  <a href="../README.md"><img src="../assets/tabs/home.svg" width="86" height="34" alt="Главная"></a>
-  <a href="team.md"><img src="../assets/tabs/team.svg" width="90" height="34" alt="Команда"></a>
-  <a href="../projects/README.md"><img src="../assets/tabs/projects.svg" width="92" height="34" alt="Проекты"></a>
-  <a href="../knowledge/README.md"><img src="../assets/tabs/knowledge-active.svg" width="116" height="34" alt="База знаний (текущий раздел)"></a>
-  <a href="workflow.md"><img src="../assets/tabs/workflow.svg" width="104" height="34" alt="Регламент"></a>
-  <a href="roadmap.md"><img src="../assets/tabs/roadmap.svg" width="134" height="34" alt="План развития"></a>
-</p>
-<!-- tabs:end -->
-
 # Хранение и восстановление
 
 Локальная копия содержит рабочие файлы и историю коммитов. GitHub хранит отправленные ветки. Локальный коммит ещё не обеспечивает восстановление после потери диска.

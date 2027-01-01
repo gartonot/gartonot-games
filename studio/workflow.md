@@ -1,14 +1,3 @@
-<!-- tabs:start -->
-<p align="center">
-  <a href="../README.md"><img src="../assets/tabs/home.svg" width="86" height="34" alt="Главная"></a>
-  <a href="team.md"><img src="../assets/tabs/team.svg" width="90" height="34" alt="Команда"></a>
-  <a href="../projects/README.md"><img src="../assets/tabs/projects.svg" width="92" height="34" alt="Проекты"></a>
-  <a href="../knowledge/README.md"><img src="../assets/tabs/knowledge.svg" width="116" height="34" alt="База знаний"></a>
-  <img src="../assets/tabs/workflow-active.svg" width="104" height="34" alt="Регламент (текущий раздел)">
-  <a href="roadmap.md"><img src="../assets/tabs/roadmap.svg" width="134" height="34" alt="План развития"></a>
-</p>
-<!-- tabs:end -->
-
 # Как работает Gartonot Games
 
 Основатель определяет цель и принимает окончательные решения. Кодекс как исполнительный продюсер координирует [команду](team.md) и отвечает за общий результат. Роли описывают распределение работы. В отчётах указываем, кто действительно работал над задачей, и отдельно помечаем смоделированные мнения.
