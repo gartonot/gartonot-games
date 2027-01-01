@@ -19,6 +19,8 @@ class MemoryTest(unittest.TestCase):
         shutil.copyfile(Path(__file__).resolve().parents[1] / "tools/memory.py", self.script)
 
     def cli(self, *args, bad=False):
+        if args[0] in ("add", "review"):
+            args = (*args, "--local-only")
         result = subprocess.run([sys.executable, "-X", "utf8", self.script, *args],
                                 capture_output=True, encoding="utf-8", cwd=self.root)
         self.assertEqual(result.returncode == 0, not bad, result.stderr)

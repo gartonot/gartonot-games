@@ -141,14 +141,33 @@ def main():
     rev.add_argument("--status", choices=STATES, required=True)
     rev.add_argument("--by", required=True)
     rev.add_argument("--reason", required=True)
+    for command in (add, rev):
+        command.add_argument("--local-only", action="store_true", help="Без коммита и отправки")
+    subs.add_parser("sync", help="Повторить отправку ожидающих автокоммитов")
     args = parser.parse_args()
+    if args.command in ("add", "review", "sync"):
+        if getattr(args, "local_only", False):
+            return record(args)
+        import memory_sync
+        with memory_sync.locked(ROOT):
+            if args.command == "sync":
+                return memory_sync.publish(ROOT)
+            return record(args, memory_sync)
+    return query(args)
+
+
+def record(args, sync=None):
     if args.command == "add":
         folder = person_dir(args.person) if args.personal else "knowledge/shared"
         if args.project is not None:
             folder = project_dir(args.project)
         data = {field: getattr(args, field) for field in FIELDS}
         data.update(scope=folder, history=[event(STATES[0], args.person, "Создание записи")])
-        return save(safe(folder) / f"{date.today()}-{uuid.uuid4().hex[:12]}.json", data)
+        for other in safe(folder).glob("*.json"):
+            old = load(safe(other.relative_to(ROOT)))
+            if all(old[k].strip().casefold() == data[k].strip().casefold() for k in FIELDS):
+                raise ValueError(f"Дубликат записи {other.name}")
+        path = safe(folder) / f"{date.today()}-{uuid.uuid4().hex[:12]}.json"
     if args.command == "review":
         path = safe(args.path)
         if not re.fullmatch(r"(?:knowledge/(?:shared|people/\d\d)|projects/[^/]+/reviews)/[^/]+\.json",
@@ -156,8 +175,19 @@ def main():
             raise ValueError("Путь вне базы уроков")
         data = load(path)
         data["history"].append(event(args.status, args.by, args.reason))
-        return save(path, data, change=True)
+    change = args.command == "review"
+    if sync:
+        sync.preflight(ROOT)
+        sync.validate_target(ROOT, path, data, change)
+    save(path, data, change=change)
+    if sync:
+        try:
+            sync.publish(ROOT, path, data)
+        except (ValueError, OSError) as exc:
+            raise ValueError(f"Запись сохранена локально. Отправка не подтверждена: {exc}") from exc
 
+
+def query(args):
     results = []
     for folder in directories(args):
         for file in sorted(safe(folder).glob("*.json")):
