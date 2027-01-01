@@ -1,9 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/gartonot-games-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/gartonot-games-light.svg">
-    <img src="assets/gartonot-games-light.svg" width="420" alt="Gartonot Games">
-  </picture>
+  <a href="assets/gartonot-games-dark.svg#gh-dark-mode-only"><img src="assets/gartonot-games-dark.svg" width="420" alt="Gartonot Games"></a>
+  <a href="assets/gartonot-games-light.svg#gh-light-mode-only"><img src="assets/gartonot-games-light.svg" width="420" alt="Gartonot Games"></a>
 </p>
 
 Здесь собрана виртуальная команда игровой студии для работы в Codex. Основатель задаёт направление игры, Кодекс подключает специалистов под задачу, а команда сохраняет проверенные профессиональные выводы для будущих проектов.
