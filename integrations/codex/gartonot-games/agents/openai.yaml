@@ -1,0 +1,6 @@
+interface:
+  display_name: "Gartonot Games"
+  short_description: "Подключить команду игровой студии"
+  default_prompt: "Подключи $gartonot-games к текущему проекту."
+policy:
+  allow_implicit_invocation: true

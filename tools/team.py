@@ -38,7 +38,7 @@ for i, (title, cards) in enumerate(groups, 1):
         lines.append('<td valign="top">')
         badge = " · <em>новое направление</em>" if new else ""
         lines.extend([
-            f'<strong>{escape(name)}</strong>　<code>#{int(number):02}</code><br>',
+            f'<strong><a href="studio/profiles/{int(number):02}.md">{escape(name)}</a></strong>　<code>#{int(number):02}</code><br>',
             f'<em>{escape(role)}</em>{badge}',
             f'<p>{escape(approach)}.</p>',
             f'<strong>{label}</strong><br>{escape(scope)}.',
