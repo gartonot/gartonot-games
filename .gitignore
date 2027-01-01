@@ -1,0 +1,21 @@
+# Local and private material
+/local/
+/private/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+*.jsonl
+*.zip
+*.exe
+*.pck
+/build/
+/dist/
+/node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
