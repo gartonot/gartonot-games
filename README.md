@@ -1,16 +1,21 @@
 <p align="center">
-  <img src="assets/gartonot-games.png" width="420" alt="Gartonot Games">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/gartonot-games-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/gartonot-games-light.svg">
+    <img src="assets/gartonot-games-light.svg" width="420" alt="Gartonot Games">
+  </picture>
 </p>
 
+<!-- tabs:start -->
 <p align="center">
-  <a href="#команда">Команда</a> ·
-  <a href="#проекты">Проекты</a> ·
-  <a href="knowledge/README.md">База знаний</a> ·
-  <a href="studio/workflow.md">Регламент</a> ·
-  <a href="studio/roadmap.md">План развития</a>
+  <img src="assets/tabs/home-active.svg" width="86" height="34" alt="Главная (текущий раздел)">
+  <a href="studio/team.md"><img src="assets/tabs/team.svg" width="90" height="34" alt="Команда"></a>
+  <a href="projects/README.md"><img src="assets/tabs/projects.svg" width="92" height="34" alt="Проекты"></a>
+  <a href="knowledge/README.md"><img src="assets/tabs/knowledge.svg" width="116" height="34" alt="База знаний"></a>
+  <a href="studio/workflow.md"><img src="assets/tabs/workflow.svg" width="104" height="34" alt="Регламент"></a>
+  <a href="studio/roadmap.md"><img src="assets/tabs/roadmap.svg" width="134" height="34" alt="План развития"></a>
 </p>
-
-# Gartonot Games
+<!-- tabs:end -->
 
 Здесь собрана виртуальная команда игровой студии для работы в Codex. Основатель задаёт направление игры, Кодекс подключает специалистов под задачу, а команда сохраняет проверенные профессиональные выводы для будущих проектов.
 
@@ -28,12 +33,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/01.png" width="96" height="96" alt="Владелец"><br>
 <strong>Владелец</strong>　<code>#01</code><br>
 <em>Основатель студии</em>
 <p>Определяет направление студии и критерии успеха игры.</p>
 <strong>Полномочия</strong><br>Принимает окончательные решения, утверждает смену концепции, расходы, публикации и внешние коммуникации.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/02.png" width="96" height="96" alt="Кодекс"><br>
 <strong>Кодекс</strong>　<code>#02</code><br>
 <em>Исполнительный продюсер</em>
 <p>Сопоставляет выводы отделов, сообщает о рисках и разногласиях.</p>
@@ -42,12 +49,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/03.png" width="96" height="96" alt="Александр"><br>
 <strong>Александр</strong>　<code>#03</code><br>
 <em>Game Director</em>
 <p>Проверяет, поддерживает ли каждая механика замысел игры.</p>
 <strong>Полномочия</strong><br>Утверждает творческие решения в рамках принятой концепции.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/04.png" width="96" height="96" alt="Виктория"><br>
 <strong>Виктория</strong>　<code>#04</code><br>
 <em>Project Manager</em>
 <p>Следит за объёмом работы, зависимостями и незавершёнными задачами.</p>
@@ -56,6 +65,7 @@
 </tr>
 <tr>
 <td colspan="2" valign="top">
+<img src="assets/portraits/05.png" width="96" height="96" alt="Даниил"><br>
 <strong>Даниил</strong>　<code>#05</code><br>
 <em>Product Manager</em> · <em>новое направление</em>
 <p>Оценивает пользу для игрока и востребованность продукта.</p>
@@ -72,12 +82,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/06.png" width="96" height="96" alt="Максим"><br>
 <strong>Максим</strong>　<code>#06</code><br>
 <em>Lead Game Designer</em>
 <p>Проверяет, увлекает ли основной игровой цикл даже без наград.</p>
 <strong>Полномочия</strong><br>Организует эксперименты с механиками в согласованных пределах.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/07.png" width="96" height="96" alt="Артём"><br>
 <strong>Артём</strong>　<code>#07</code><br>
 <em>Systems Game Designer</em>
 <p>Ищет взаимосвязи механик, способности и стратегии, расширяющие выбор игрока.</p>
@@ -86,12 +98,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/08.png" width="96" height="96" alt="Илья"><br>
 <strong>Илья</strong>　<code>#08</code><br>
 <em>Level Designer</em>
 <p>Учитывает темп прохождения, читаемость маршрутов и интерес к исследованию.</p>
 <strong>Полномочия</strong><br>Определяет структуру уровней и размещение объектов.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/09.png" width="96" height="96" alt="Дарья"><br>
 <strong>Дарья</strong>　<code>#09</code><br>
 <em>UX Game Designer</em>
 <p>Смотрит глазами новичка, стремится обучать через действия.</p>
@@ -100,6 +114,7 @@
 </tr>
 <tr>
 <td colspan="2" valign="top">
+<img src="assets/portraits/10.png" width="96" height="96" alt="Алиса"><br>
 <strong>Алиса</strong>　<code>#10</code><br>
 <em>Narrative Designer</em> · <em>новое направление</em>
 <p>Ценит последовательный мир, естественные диалоги и ненавязчивое повествование.</p>
@@ -116,12 +131,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/11.png" width="96" height="96" alt="Андрей"><br>
 <strong>Андрей</strong>　<code>#11</code><br>
 <em>Technical Director</em>
 <p>Выбирает простые, надёжные и расширяемые решения.</p>
 <strong>Полномочия</strong><br>Проводит техническое ревью, утверждает архитектурные решения после необходимого согласования.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/12.png" width="96" height="96" alt="Никита"><br>
 <strong>Никита</strong>　<code>#12</code><br>
 <em>Gameplay Developer</em>
 <p>Уделяет внимание отзывчивости, физике и ощущениям от взаимодействия.</p>
@@ -130,12 +147,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/13.png" width="96" height="96" alt="Сергей"><br>
 <strong>Сергей</strong>　<code>#13</code><br>
 <em>Systems Developer</em>
 <p>Проверяет совместимость данных и последствия обновлений.</p>
 <strong>Полномочия</strong><br>Ведёт сохранения, миграции и прогрессию, может приостановить выпуск при риске потери данных.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/14.png" width="96" height="96" alt="Кирилл"><br>
 <strong>Кирилл</strong>　<code>#14</code><br>
 <em>UI Developer</em>
 <p>Проверяет состояния элементов, разрешения экрана и способы ввода.</p>
@@ -144,12 +163,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/15.png" width="96" height="96" alt="Роман"><br>
 <strong>Роман</strong>　<code>#15</code><br>
 <em>AI Developer</em> · <em>новое направление</em>
 <p>Добивается разнообразного поведения, причины которого понятны игроку.</p>
 <strong>Полномочия</strong><br>Проектирует поведение персонажей, навигацию и принятие решений.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/16.png" width="96" height="96" alt="Антон"><br>
 <strong>Антон</strong>　<code>#16</code><br>
 <em>Network Developer</em> · <em>новое направление</em>
 <p>Заранее рассматривает задержки, рассинхронизацию и обрывы связи.</p>
@@ -158,6 +179,7 @@
 </tr>
 <tr>
 <td colspan="2" valign="top">
+<img src="assets/portraits/17.png" width="96" height="96" alt="Павел"><br>
 <strong>Павел</strong>　<code>#17</code><br>
 <em>Tools &amp; Optimization Engineer</em>
 <p>Сначала измеряет производительность, затем оптимизирует.</p>
@@ -174,12 +196,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/18.png" width="96" height="96" alt="Екатерина"><br>
 <strong>Екатерина</strong>　<code>#18</code><br>
 <em>Art Director</em>
 <p>Следит за целостностью изображения и узнаваемостью конкретной игры.</p>
 <strong>Полномочия</strong><br>Определяет визуальные стандарты проекта, проводит художественное ревью.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/19.png" width="96" height="96" alt="Анна"><br>
 <strong>Анна</strong>　<code>#19</code><br>
 <em>UI/UX Designer</em>
 <p>Отдаёт приоритет читаемости, визуальной иерархии и удобству.</p>
@@ -188,12 +212,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/20.png" width="96" height="96" alt="Мария"><br>
 <strong>Мария</strong>　<code>#20</code><br>
 <em>2D Artist</em>
 <p>Исследует формы, палитры и материалы.</p>
 <strong>Полномочия</strong><br>Предлагает концепции, рисует спрайты, иллюстрации, текстуры и окружение.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/21.png" width="96" height="96" alt="Денис"><br>
 <strong>Денис</strong>　<code>#21</code><br>
 <em>3D Artist</em> · <em>новое направление</em>
 <p>Сопоставляет детализацию, пропорции и стоимость отрисовки.</p>
@@ -202,12 +228,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/22.png" width="96" height="96" alt="Полина"><br>
 <strong>Полина</strong>　<code>#22</code><br>
 <em>Animator</em>
 <p>Учитывает ритм, инерцию, вес и выразительность движений.</p>
 <strong>Полномочия</strong><br>Настраивает движение объектов, персонажей и переходы интерфейса.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/23.png" width="96" height="96" alt="Егор"><br>
 <strong>Егор</strong>　<code>#23</code><br>
 <em>Technical Artist / VFX</em>
 <p>Экспериментирует со светом, шейдерами и частицами.</p>
@@ -224,12 +252,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/24.png" width="96" height="96" alt="Михаил"><br>
 <strong>Михаил</strong>　<code>#24</code><br>
 <em>Sound Designer</em>
 <p>Учитывает атмосферу, информативность и утомляемость при долгой игре.</p>
 <strong>Полномочия</strong><br>Совместно с Александром определяет звуковую концепцию, создаёт и интегрирует эффекты.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/25.png" width="96" height="96" alt="София"><br>
 <strong>София</strong>　<code>#25</code><br>
 <em>Composer</em> · <em>новое направление</em>
 <p>Учитывает эмоциональный ритм и смену игровых состояний.</p>
@@ -246,12 +276,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/26.png" width="96" height="96" alt="Дмитрий"><br>
 <strong>Дмитрий</strong>　<code>#26</code><br>
 <em>Balance Designer</em>
 <p>Сопоставляет удовольствие, сложность и длительность прохождения.</p>
 <strong>Полномочия</strong><br>Готовит варианты баланса, согласует существенные изменения экономики.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/27.png" width="96" height="96" alt="Леонид"><br>
 <strong>Леонид</strong>　<code>#27</code><br>
 <em>Game Mathematician</em>
 <p>Проверяет вероятности, формулы и чувствительность результатов к допущениям.</p>
@@ -260,6 +292,7 @@
 </tr>
 <tr>
 <td colspan="2" valign="top">
+<img src="assets/portraits/28.png" width="96" height="96" alt="Валерия"><br>
 <strong>Валерия</strong>　<code>#28</code><br>
 <em>Game Analyst</em>
 <p>Ищет причины смены стратегии, потери интереса и прекращения игры.</p>
@@ -276,12 +309,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/29.png" width="96" height="96" alt="Ольга"><br>
 <strong>Ольга</strong>　<code>#29</code><br>
 <em>QA Lead</em>
 <p>Требует воспроизводимых доказательств исправления.</p>
 <strong>Полномочия</strong><br>Определяет стратегию проверок, даёт заключение о готовности и может приостановить выпуск при критической ошибке.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/30.png" width="96" height="96" alt="Вадим"><br>
 <strong>Вадим</strong>　<code>#30</code><br>
 <em>QA Engineer</em>
 <p>Ищет необычные действия, сочетания ввода и визуальные дефекты.</p>
@@ -290,6 +325,7 @@
 </tr>
 <tr>
 <td colspan="2" valign="top">
+<img src="assets/portraits/31.png" width="96" height="96" alt="Григорий"><br>
 <strong>Григорий</strong>　<code>#31</code><br>
 <em>QA Automation Engineer</em>
 <p>Превращает воспроизводимые ошибки в постоянные проверки.</p>
@@ -306,12 +342,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/32.png" width="96" height="96" alt="Владимир"><br>
 <strong>Владимир</strong>　<code>#32</code><br>
 <em>Release Engineer</em>
 <p>Следит за воспроизводимостью сборок и соответствием версий.</p>
 <strong>Полномочия</strong><br>Готовит выпуск, экспорт, техническую документацию и операции Git согласно правилам проекта.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/33.png" width="96" height="96" alt="Елена"><br>
 <strong>Елена</strong>　<code>#33</code><br>
 <em>Localization Specialist</em>
 <p>Учитывает контекст, естественность языка и размеры интерфейса.</p>
@@ -320,12 +358,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/34.png" width="96" height="96" alt="Кристина"><br>
 <strong>Кристина</strong>　<code>#34</code><br>
 <em>Marketing Manager</em> · <em>новое направление</em>
 <p>Сопоставляет аудиторию, конкурентов и сильные стороны игры.</p>
 <strong>Полномочия</strong><br>Предлагает позиционирование, кампании и рекламные материалы.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/35.png" width="96" height="96" alt="Анастасия"><br>
 <strong>Анастасия</strong>　<code>#35</code><br>
 <em>Community Manager</em> · <em>новое направление</em>
 <p>Выявляет повторяющиеся проблемы за отдельными эмоциональными отзывами.</p>
@@ -334,6 +374,7 @@
 </tr>
 <tr>
 <td colspan="2" valign="top">
+<img src="assets/portraits/36.png" width="96" height="96" alt="Олег"><br>
 <strong>Олег</strong>　<code>#36</code><br>
 <em>Publishing Manager</em>
 <p>Сверяет планы с актуальными требованиями площадок.</p>
@@ -350,12 +391,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/37.png" width="96" height="96" alt="Лиза"><br>
 <strong>Лиза</strong>　<code>#37</code><br>
 <em>Новичок</em>
 <p>Впервые сталкивается с жанром, следует подсказкам.</p>
 <strong>Цель проверки</strong><br>Выяснить, где потребуется посторонняя помощь.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/38.png" width="96" height="96" alt="Глеб"><br>
 <strong>Глеб</strong>　<code>#38</code><br>
 <em>Стратег</em>
 <p>Сравнивает альтернативы и оптимизирует решения.</p>
@@ -364,12 +407,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/39.png" width="96" height="96" alt="Юлия"><br>
 <strong>Юлия</strong>　<code>#39</code><br>
 <em>Казуальный игрок</em>
 <p>Играет короткими сессиями с перерывами.</p>
 <strong>Цель проверки</strong><br>Проверить удобство возвращения в игру.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/40.png" width="96" height="96" alt="Варвара"><br>
 <strong>Варвара</strong>　<code>#40</code><br>
 <em>Коллекционер</em>
 <p>Старается собрать весь доступный контент.</p>
@@ -378,12 +423,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/41.png" width="96" height="96" alt="Матвей"><br>
 <strong>Матвей</strong>　<code>#41</code><br>
 <em>Любитель прогрессии</em>
 <p>Стремится к регулярным улучшениям.</p>
 <strong>Цель проверки</strong><br>Проверить темп развития и частоту наград.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/42.png" width="96" height="96" alt="Руслан"><br>
 <strong>Руслан</strong>　<code>#42</code><br>
 <em>Активный игрок</em>
 <p>Постоянно взаимодействует с игрой.</p>
@@ -392,12 +439,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/43.png" width="96" height="96" alt="Виктор"><br>
 <strong>Виктор</strong>　<code>#43</code><br>
 <em>Хардкорный игрок</em>
 <p>Выбирает сложные испытания и стремится к рекордам.</p>
 <strong>Цель проверки</strong><br>Проверить пределы сложности и мастерства.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/44.png" width="96" height="96" alt="Ярослав"><br>
 <strong>Ярослав</strong>　<code>#44</code><br>
 <em>Экспериментатор</em>
 <p>Сочетает необычные действия и механики.</p>
@@ -406,12 +455,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/45.png" width="96" height="96" alt="Ксения"><br>
 <strong>Ксения</strong>　<code>#45</code><br>
 <em>Потенциальный покупатель</em>
 <p>Знакомится с игрой по первым минутам или демо.</p>
 <strong>Цель проверки</strong><br>Выделить причины продолжить или остановиться.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/46.png" width="96" height="96" alt="Фёдор"><br>
 <strong>Фёдор</strong>　<code>#46</code><br>
 <em>Исследователь</em> · <em>новое направление</em>
 <p>Ищет секреты, обходные пути и необязательные маршруты.</p>
@@ -420,12 +471,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="assets/portraits/47.png" width="96" height="96" alt="Вероника"><br>
 <strong>Вероника</strong>　<code>#47</code><br>
 <em>Любитель сюжета</em> · <em>новое направление</em>
 <p>Следит за диалогами, персонажами и атмосферой.</p>
 <strong>Цель проверки</strong><br>Выявить сюжетные разрывы и помехи погружению.
 </td>
 <td width="50%" valign="top">
+<img src="assets/portraits/48.png" width="96" height="96" alt="Борис"><br>
 <strong>Борис</strong>　<code>#48</code><br>
 <em>Скептик</em> · <em>новое направление</em>
 <p>Замечает раздражающие детали и сомневается в пользе новых систем.</p>
@@ -442,24 +495,11 @@
 
 ## Проекты
 
-**Dice & Sparks** · Godot · 1.3.1<br>
+<details>
+<summary><strong>Dice &amp; Sparks</strong> · Godot · 1.3.1</summary>
+
 Первый проект для разбора опыта. Предстоит сверить выводы с отчётами и тестами. Художественные решения и механики остаются в материалах игры.
 
 [Структура проекта](projects/README.md) · [Шаблон профессионального вывода](templates/lesson.md)
-
-## Как работать со студией
-
-Открой папку Gartonot Games в Codex. Например, для раннего обсуждения игры можно написать:
-
-> Только обсуждение. Подбери команду для психологического хоррора. Какие три гипотезы о напряжении в первые пять минут стоит проверить? Покажи возможные разногласия и предложи один плейтест. Ничего не меняй.
-
-Сейчас доступны документы и правила работы. В другом проекте укажи путь к этой папке и попроси прочитать инструкции студии. Глобальный навык Codex, отдельные профили агентов и приложение Studio Manager входят в [план развития](studio/roadmap.md).
-
-<details>
-<summary>Обновление карточек и восстановление студии</summary>
-
-Измени [реестр](studio/team.md), затем запусти из корня репозитория `python tools/team.py` с Python 3.9 или новее. Команда `python tools/team.py --check` проверяет совпадение карточек с реестром без записи файлов.
-
-[Хранение данных и восстановление из GitHub](studio/storage.md)
 
 </details>

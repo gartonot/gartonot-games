@@ -14,12 +14,16 @@ for line in team.splitlines():
     title = re.fullmatch(r"## \d+\. (.*)", line)
     if title:
         groups.append((title[1], []))
-    if not re.match(r"^\| \d+ \|", line):
+    if not re.match(r"^\| \d+<br>", line):
         continue
     number, identity, approach, scope = map(str.strip, line.strip("|").split("|"))
+    number, thumbnail = number.split("<br>", 1)
+    portrait = f"assets/portraits/{int(number):02}.png"
+    if not (root / portrait).is_file() or f'src="../{portrait}"' not in thumbnail:
+        sys.exit(f"Проверь портрет {number} в studio/team.md")
     name, role, *tags = identity.split(" · ")
     ids.append(int(number))
-    groups[-1][1].append((number, name, role, approach, scope, bool(tags)))
+    groups[-1][1].append((number, portrait, name, role, approach, scope, bool(tags)))
 
 if len(groups) != 9 or ids != list(range(1, 49)):
     raise ValueError("Проверь отделы и номера участников в studio/team.md")
@@ -28,7 +32,7 @@ blocks = []
 for i, (title, cards) in enumerate(groups, 1):
     label = "Цель проверки" if i == 9 else "Полномочия"
     lines = ["<details>", f"<summary><strong>{i:02}　{escape(title)}</strong> · {len(cards)}</summary>", "", "<table>"]
-    for j, (number, name, role, approach, scope, new) in enumerate(cards):
+    for j, (number, portrait, name, role, approach, scope, new) in enumerate(cards):
         if j % 2 == 0:
             lines.append("<tr>")
         last = j == len(cards) - 1
@@ -36,6 +40,7 @@ for i, (title, cards) in enumerate(groups, 1):
         badge = " · <em>новое направление</em>" if new else ""
         lines.extend([
             f'<td {size} valign="top">',
+            f'<img src="{portrait}" width="96" height="96" alt="{escape(name)}"><br>',
             f'<strong>{escape(name)}</strong>　<code>#{int(number):02}</code><br>',
             f'<em>{escape(role)}</em>{badge}',
             f'<p>{escape(approach)}.</p>',

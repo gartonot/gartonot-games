@@ -1,3 +1,14 @@
+<!-- tabs:start -->
+<p align="center">
+  <a href="../README.md"><img src="../assets/tabs/home.svg" width="86" height="34" alt="Главная"></a>
+  <a href="../studio/team.md"><img src="../assets/tabs/team.svg" width="90" height="34" alt="Команда"></a>
+  <a href="../projects/README.md"><img src="../assets/tabs/projects.svg" width="92" height="34" alt="Проекты"></a>
+  <img src="../assets/tabs/knowledge-active.svg" width="116" height="34" alt="База знаний (текущий раздел)">
+  <a href="../studio/workflow.md"><img src="../assets/tabs/workflow.svg" width="104" height="34" alt="Регламент"></a>
+  <a href="../studio/roadmap.md"><img src="../assets/tabs/roadmap.svg" width="134" height="34" alt="План развития"></a>
+</p>
+<!-- tabs:end -->
+
 # Память Gartonot Games
 
 Память студии состоит из записей, которые можно прочитать, проверить и исправить. В новом сеансе исполнитель получает только материалы, подходящие текущей задаче. Инструкции ниже описывают ручной процесс до появления автоматизации.

@@ -1,3 +1,14 @@
+<!-- tabs:start -->
+<p align="center">
+  <a href="../README.md"><img src="../assets/tabs/home.svg" width="86" height="34" alt="Главная"></a>
+  <a href="team.md"><img src="../assets/tabs/team.svg" width="90" height="34" alt="Команда"></a>
+  <a href="../projects/README.md"><img src="../assets/tabs/projects.svg" width="92" height="34" alt="Проекты"></a>
+  <a href="../knowledge/README.md"><img src="../assets/tabs/knowledge.svg" width="116" height="34" alt="База знаний"></a>
+  <a href="workflow.md"><img src="../assets/tabs/workflow.svg" width="104" height="34" alt="Регламент"></a>
+  <img src="../assets/tabs/roadmap-active.svg" width="134" height="34" alt="План развития (текущий раздел)">
+</p>
+<!-- tabs:end -->
+
 # План развития Gartonot Games
 
 | Этап | Результат | Как проверить |
