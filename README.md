@@ -18,15 +18,17 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/01.png" width="96" height="96" alt="Владелец"><br>
+<td width="112" align="center"><img src="assets/portraits/01.png" width="96" height="96" alt="Владелец"></td>
+<td valign="top">
 <strong>Владелец</strong>　<code>#01</code><br>
 <em>Основатель студии</em>
 <p>Определяет направление студии и критерии успеха игры.</p>
 <strong>Полномочия</strong><br>Принимает окончательные решения, утверждает смену концепции, расходы, публикации и внешние коммуникации.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/02.png" width="96" height="96" alt="Кодекс"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/02.png" width="96" height="96" alt="Кодекс"></td>
+<td valign="top">
 <strong>Кодекс</strong>　<code>#02</code><br>
 <em>Исполнительный продюсер</em>
 <p>Сопоставляет выводы отделов, сообщает о рисках и разногласиях.</p>
@@ -34,15 +36,17 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/03.png" width="96" height="96" alt="Александр"><br>
+<td width="112" align="center"><img src="assets/portraits/03.png" width="96" height="96" alt="Александр"></td>
+<td valign="top">
 <strong>Александр</strong>　<code>#03</code><br>
 <em>Game Director</em>
 <p>Проверяет, поддерживает ли каждая механика замысел игры.</p>
 <strong>Полномочия</strong><br>Утверждает творческие решения в рамках принятой концепции.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/04.png" width="96" height="96" alt="Виктория"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/04.png" width="96" height="96" alt="Виктория"></td>
+<td valign="top">
 <strong>Виктория</strong>　<code>#04</code><br>
 <em>Project Manager</em>
 <p>Следит за объёмом работы, зависимостями и незавершёнными задачами.</p>
@@ -50,8 +54,8 @@
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-<img src="assets/portraits/05.png" width="96" height="96" alt="Даниил"><br>
+<td width="112" align="center"><img src="assets/portraits/05.png" width="96" height="96" alt="Даниил"></td>
+<td valign="top">
 <strong>Даниил</strong>　<code>#05</code><br>
 <em>Product Manager</em> · <em>новое направление</em>
 <p>Оценивает пользу для игрока и востребованность продукта.</p>
@@ -67,15 +71,17 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/06.png" width="96" height="96" alt="Максим"><br>
+<td width="112" align="center"><img src="assets/portraits/06.png" width="96" height="96" alt="Максим"></td>
+<td valign="top">
 <strong>Максим</strong>　<code>#06</code><br>
 <em>Lead Game Designer</em>
 <p>Проверяет, увлекает ли основной игровой цикл даже без наград.</p>
 <strong>Полномочия</strong><br>Организует эксперименты с механиками в согласованных пределах.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/07.png" width="96" height="96" alt="Артём"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/07.png" width="96" height="96" alt="Артём"></td>
+<td valign="top">
 <strong>Артём</strong>　<code>#07</code><br>
 <em>Systems Game Designer</em>
 <p>Ищет взаимосвязи механик, способности и стратегии, расширяющие выбор игрока.</p>
@@ -83,15 +89,17 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/08.png" width="96" height="96" alt="Илья"><br>
+<td width="112" align="center"><img src="assets/portraits/08.png" width="96" height="96" alt="Илья"></td>
+<td valign="top">
 <strong>Илья</strong>　<code>#08</code><br>
 <em>Level Designer</em>
 <p>Учитывает темп прохождения, читаемость маршрутов и интерес к исследованию.</p>
 <strong>Полномочия</strong><br>Определяет структуру уровней и размещение объектов.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/09.png" width="96" height="96" alt="Дарья"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/09.png" width="96" height="96" alt="Дарья"></td>
+<td valign="top">
 <strong>Дарья</strong>　<code>#09</code><br>
 <em>UX Game Designer</em>
 <p>Смотрит глазами новичка, стремится обучать через действия.</p>
@@ -99,8 +107,8 @@
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-<img src="assets/portraits/10.png" width="96" height="96" alt="Алиса"><br>
+<td width="112" align="center"><img src="assets/portraits/10.png" width="96" height="96" alt="Алиса"></td>
+<td valign="top">
 <strong>Алиса</strong>　<code>#10</code><br>
 <em>Narrative Designer</em> · <em>новое направление</em>
 <p>Ценит последовательный мир, естественные диалоги и ненавязчивое повествование.</p>
@@ -187,15 +195,17 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/18.png" width="96" height="96" alt="Екатерина"><br>
+<td width="112" align="center"><img src="assets/portraits/18.png" width="96" height="96" alt="Екатерина"></td>
+<td valign="top">
 <strong>Екатерина</strong>　<code>#18</code><br>
 <em>Art Director</em>
 <p>Следит за целостностью изображения и узнаваемостью конкретной игры.</p>
 <strong>Полномочия</strong><br>Определяет визуальные стандарты проекта, проводит художественное ревью.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/19.png" width="96" height="96" alt="Анна"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/19.png" width="96" height="96" alt="Анна"></td>
+<td valign="top">
 <strong>Анна</strong>　<code>#19</code><br>
 <em>UI/UX Designer</em>
 <p>Отдаёт приоритет читаемости, визуальной иерархии и удобству.</p>
@@ -203,15 +213,17 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/20.png" width="96" height="96" alt="Мария"><br>
+<td width="112" align="center"><img src="assets/portraits/20.png" width="96" height="96" alt="Мария"></td>
+<td valign="top">
 <strong>Мария</strong>　<code>#20</code><br>
 <em>2D Artist</em>
 <p>Исследует формы, палитры и материалы.</p>
 <strong>Полномочия</strong><br>Предлагает концепции, рисует спрайты, иллюстрации, текстуры и окружение.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/21.png" width="96" height="96" alt="Денис"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/21.png" width="96" height="96" alt="Денис"></td>
+<td valign="top">
 <strong>Денис</strong>　<code>#21</code><br>
 <em>3D Artist</em> · <em>новое направление</em>
 <p>Сопоставляет детализацию, пропорции и стоимость отрисовки.</p>
@@ -219,15 +231,17 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/22.png" width="96" height="96" alt="Полина"><br>
+<td width="112" align="center"><img src="assets/portraits/22.png" width="96" height="96" alt="Полина"></td>
+<td valign="top">
 <strong>Полина</strong>　<code>#22</code><br>
 <em>Animator</em>
 <p>Учитывает ритм, инерцию, вес и выразительность движений.</p>
 <strong>Полномочия</strong><br>Настраивает движение объектов, персонажей и переходы интерфейса.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/23.png" width="96" height="96" alt="Егор"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/23.png" width="96" height="96" alt="Егор"></td>
+<td valign="top">
 <strong>Егор</strong>　<code>#23</code><br>
 <em>Technical Artist / VFX</em>
 <p>Экспериментирует со светом, шейдерами и частицами.</p>
@@ -243,15 +257,17 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/24.png" width="96" height="96" alt="Михаил"><br>
+<td width="112" align="center"><img src="assets/portraits/24.png" width="96" height="96" alt="Михаил"></td>
+<td valign="top">
 <strong>Михаил</strong>　<code>#24</code><br>
 <em>Sound Designer</em>
 <p>Учитывает атмосферу, информативность и утомляемость при долгой игре.</p>
 <strong>Полномочия</strong><br>Совместно с Александром определяет звуковую концепцию, создаёт и интегрирует эффекты.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/25.png" width="96" height="96" alt="София"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/25.png" width="96" height="96" alt="София"></td>
+<td valign="top">
 <strong>София</strong>　<code>#25</code><br>
 <em>Composer</em> · <em>новое направление</em>
 <p>Учитывает эмоциональный ритм и смену игровых состояний.</p>
@@ -267,15 +283,17 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/26.png" width="96" height="96" alt="Дмитрий"><br>
+<td width="112" align="center"><img src="assets/portraits/26.png" width="96" height="96" alt="Дмитрий"></td>
+<td valign="top">
 <strong>Дмитрий</strong>　<code>#26</code><br>
 <em>Balance Designer</em>
 <p>Сопоставляет удовольствие, сложность и длительность прохождения.</p>
 <strong>Полномочия</strong><br>Готовит варианты баланса, согласует существенные изменения экономики.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/27.png" width="96" height="96" alt="Леонид"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/27.png" width="96" height="96" alt="Леонид"></td>
+<td valign="top">
 <strong>Леонид</strong>　<code>#27</code><br>
 <em>Game Mathematician</em>
 <p>Проверяет вероятности, формулы и чувствительность результатов к допущениям.</p>
@@ -283,8 +301,8 @@
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-<img src="assets/portraits/28.png" width="96" height="96" alt="Валерия"><br>
+<td width="112" align="center"><img src="assets/portraits/28.png" width="96" height="96" alt="Валерия"></td>
+<td valign="top">
 <strong>Валерия</strong>　<code>#28</code><br>
 <em>Game Analyst</em>
 <p>Ищет причины смены стратегии, потери интереса и прекращения игры.</p>
@@ -300,15 +318,17 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/29.png" width="96" height="96" alt="Ольга"><br>
+<td width="112" align="center"><img src="assets/portraits/29.png" width="96" height="96" alt="Ольга"></td>
+<td valign="top">
 <strong>Ольга</strong>　<code>#29</code><br>
 <em>QA Lead</em>
 <p>Требует воспроизводимых доказательств исправления.</p>
 <strong>Полномочия</strong><br>Определяет стратегию проверок, даёт заключение о готовности и может приостановить выпуск при критической ошибке.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/30.png" width="96" height="96" alt="Вадим"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/30.png" width="96" height="96" alt="Вадим"></td>
+<td valign="top">
 <strong>Вадим</strong>　<code>#30</code><br>
 <em>QA Engineer</em>
 <p>Ищет необычные действия, сочетания ввода и визуальные дефекты.</p>
@@ -316,8 +336,8 @@
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-<img src="assets/portraits/31.png" width="96" height="96" alt="Григорий"><br>
+<td width="112" align="center"><img src="assets/portraits/31.png" width="96" height="96" alt="Григорий"></td>
+<td valign="top">
 <strong>Григорий</strong>　<code>#31</code><br>
 <em>QA Automation Engineer</em>
 <p>Превращает воспроизводимые ошибки в постоянные проверки.</p>
@@ -333,15 +353,17 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/32.png" width="96" height="96" alt="Владимир"><br>
+<td width="112" align="center"><img src="assets/portraits/32.png" width="96" height="96" alt="Владимир"></td>
+<td valign="top">
 <strong>Владимир</strong>　<code>#32</code><br>
 <em>Release Engineer</em>
 <p>Следит за воспроизводимостью сборок и соответствием версий.</p>
 <strong>Полномочия</strong><br>Готовит выпуск, экспорт, техническую документацию и операции Git согласно правилам проекта.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/33.png" width="96" height="96" alt="Елена"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/33.png" width="96" height="96" alt="Елена"></td>
+<td valign="top">
 <strong>Елена</strong>　<code>#33</code><br>
 <em>Localization Specialist</em>
 <p>Учитывает контекст, естественность языка и размеры интерфейса.</p>
@@ -349,15 +371,17 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/34.png" width="96" height="96" alt="Кристина"><br>
+<td width="112" align="center"><img src="assets/portraits/34.png" width="96" height="96" alt="Кристина"></td>
+<td valign="top">
 <strong>Кристина</strong>　<code>#34</code><br>
 <em>Marketing Manager</em> · <em>новое направление</em>
 <p>Сопоставляет аудиторию, конкурентов и сильные стороны игры.</p>
 <strong>Полномочия</strong><br>Предлагает позиционирование, кампании и рекламные материалы.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/35.png" width="96" height="96" alt="Анастасия"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/35.png" width="96" height="96" alt="Анастасия"></td>
+<td valign="top">
 <strong>Анастасия</strong>　<code>#35</code><br>
 <em>Community Manager</em> · <em>новое направление</em>
 <p>Выявляет повторяющиеся проблемы за отдельными эмоциональными отзывами.</p>
@@ -365,8 +389,8 @@
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-<img src="assets/portraits/36.png" width="96" height="96" alt="Олег"><br>
+<td width="112" align="center"><img src="assets/portraits/36.png" width="96" height="96" alt="Олег"></td>
+<td valign="top">
 <strong>Олег</strong>　<code>#36</code><br>
 <em>Publishing Manager</em>
 <p>Сверяет планы с актуальными требованиями площадок.</p>
@@ -382,15 +406,17 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/37.png" width="96" height="96" alt="Лиза"><br>
+<td width="112" align="center"><img src="assets/portraits/37.png" width="96" height="96" alt="Лиза"></td>
+<td valign="top">
 <strong>Лиза</strong>　<code>#37</code><br>
 <em>Новичок</em>
 <p>Впервые сталкивается с жанром, следует подсказкам.</p>
 <strong>Цель проверки</strong><br>Выяснить, где потребуется посторонняя помощь.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/38.png" width="96" height="96" alt="Глеб"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/38.png" width="96" height="96" alt="Глеб"></td>
+<td valign="top">
 <strong>Глеб</strong>　<code>#38</code><br>
 <em>Стратег</em>
 <p>Сравнивает альтернативы и оптимизирует решения.</p>
@@ -398,15 +424,17 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/39.png" width="96" height="96" alt="Юлия"><br>
+<td width="112" align="center"><img src="assets/portraits/39.png" width="96" height="96" alt="Юлия"></td>
+<td valign="top">
 <strong>Юлия</strong>　<code>#39</code><br>
 <em>Казуальный игрок</em>
 <p>Играет короткими сессиями с перерывами.</p>
 <strong>Цель проверки</strong><br>Проверить удобство возвращения в игру.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/40.png" width="96" height="96" alt="Варвара"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/40.png" width="96" height="96" alt="Варвара"></td>
+<td valign="top">
 <strong>Варвара</strong>　<code>#40</code><br>
 <em>Коллекционер</em>
 <p>Старается собрать весь доступный контент.</p>
@@ -414,15 +442,17 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/41.png" width="96" height="96" alt="Матвей"><br>
+<td width="112" align="center"><img src="assets/portraits/41.png" width="96" height="96" alt="Матвей"></td>
+<td valign="top">
 <strong>Матвей</strong>　<code>#41</code><br>
 <em>Любитель прогрессии</em>
 <p>Стремится к регулярным улучшениям.</p>
 <strong>Цель проверки</strong><br>Проверить темп развития и частоту наград.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/42.png" width="96" height="96" alt="Руслан"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/42.png" width="96" height="96" alt="Руслан"></td>
+<td valign="top">
 <strong>Руслан</strong>　<code>#42</code><br>
 <em>Активный игрок</em>
 <p>Постоянно взаимодействует с игрой.</p>
@@ -430,15 +460,17 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/43.png" width="96" height="96" alt="Виктор"><br>
+<td width="112" align="center"><img src="assets/portraits/43.png" width="96" height="96" alt="Виктор"></td>
+<td valign="top">
 <strong>Виктор</strong>　<code>#43</code><br>
 <em>Хардкорный игрок</em>
 <p>Выбирает сложные испытания и стремится к рекордам.</p>
 <strong>Цель проверки</strong><br>Проверить пределы сложности и мастерства.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/44.png" width="96" height="96" alt="Ярослав"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/44.png" width="96" height="96" alt="Ярослав"></td>
+<td valign="top">
 <strong>Ярослав</strong>　<code>#44</code><br>
 <em>Экспериментатор</em>
 <p>Сочетает необычные действия и механики.</p>
@@ -446,15 +478,17 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/45.png" width="96" height="96" alt="Ксения"><br>
+<td width="112" align="center"><img src="assets/portraits/45.png" width="96" height="96" alt="Ксения"></td>
+<td valign="top">
 <strong>Ксения</strong>　<code>#45</code><br>
 <em>Потенциальный покупатель</em>
 <p>Знакомится с игрой по первым минутам или демо.</p>
 <strong>Цель проверки</strong><br>Выделить причины продолжить или остановиться.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/46.png" width="96" height="96" alt="Фёдор"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/46.png" width="96" height="96" alt="Фёдор"></td>
+<td valign="top">
 <strong>Фёдор</strong>　<code>#46</code><br>
 <em>Исследователь</em> · <em>новое направление</em>
 <p>Ищет секреты, обходные пути и необязательные маршруты.</p>
@@ -462,15 +496,17 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/portraits/47.png" width="96" height="96" alt="Вероника"><br>
+<td width="112" align="center"><img src="assets/portraits/47.png" width="96" height="96" alt="Вероника"></td>
+<td valign="top">
 <strong>Вероника</strong>　<code>#47</code><br>
 <em>Любитель сюжета</em> · <em>новое направление</em>
 <p>Следит за диалогами, персонажами и атмосферой.</p>
 <strong>Цель проверки</strong><br>Выявить сюжетные разрывы и помехи погружению.
 </td>
-<td width="50%" valign="top">
-<img src="assets/portraits/48.png" width="96" height="96" alt="Борис"><br>
+</tr>
+<tr>
+<td width="112" align="center"><img src="assets/portraits/48.png" width="96" height="96" alt="Борис"></td>
+<td valign="top">
 <strong>Борис</strong>　<code>#48</code><br>
 <em>Скептик</em> · <em>новое направление</em>
 <p>Замечает раздражающие детали и сомневается в пользе новых систем.</p>
